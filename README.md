@@ -5,6 +5,7 @@ by model, project and session, and later what your agents are doing.
 
 **Status:** design stage. There is nothing to install yet.
 
+- [Project brief](docs/project-brief.md): goals, features and decisions
 - [Design](docs/design.md): what is being built and why
 - [Build log](docs/build-log.md): how AI agents and skills are used to build it
 
