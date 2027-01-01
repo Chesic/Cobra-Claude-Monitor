@@ -14,6 +14,19 @@ Template:
 - Next step:
 ```
 
+## 2027-01-01: Project brief
+
+- **Asked for:** one document that tells Claude Code what is being built, so the owner doesn't
+  have to explain it again.
+- **Agents and skills used:** one Claude thread in a claude.ai project, with no extra skills.
+- **Done:** wrote `docs/project-brief.md` from the requirements interview, and pointed `CLAUDE.md`
+  to it so every session reads it first.
+- **Decisions and why:** the brief marks Claude's unconfirmed suggestions as proposed, so they
+  aren't mistaken for the owner's decisions.
+- **Went wrong, and the fix:** the first handoff covered token tracking but left out most of the
+  wider product decisions. The brief fills that gap.
+- **Next step:** build step 1 in `docs/design.md`, the server.
+
 ## 2027-01-01: Research and handoff
 
 - **Asked for:** start the local token tracker, then hand the coding over to Claude Code

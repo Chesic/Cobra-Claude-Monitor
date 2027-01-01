@@ -1,7 +1,10 @@
 # Cobra-Monitor: instructions for Claude Code
 
-Read `docs/design.md` before planning or writing code. Read the newest entry in
-`docs/build-log.md` to see where the last session stopped.
+Read these before planning or writing code:
+
+1. `docs/project-brief.md`: what is being built, why, and what is already decided
+2. `docs/design.md`: how token tracking should work
+3. The newest entry in `docs/build-log.md`: where the last session stopped
 
 ## How we work
 
